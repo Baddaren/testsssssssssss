@@ -1,0 +1,1180 @@
+{
+  "gtcHelperPreset": 1,
+  "profiles": {
+    "Sorcerer Flame": {
+      "autoParty": {
+        "acceptEnabled": false,
+        "acceptLeader": "",
+        "enabled": false,
+        "sendList": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "partyBossDamage": {
+        "bosses": [],
+        "enabled": false,
+        "selectedBoss": 1
+      },
+      "autoTargetHotkey": "F11",
+      "target": {
+        "allCreatures": true,
+        "allCreaturesIndex": 1,
+        "allCreaturesSettings": {
+          "priority": 0,
+          "danger": 0,
+          "maxDistance": 10,
+          "movementMode": "smart_kite",
+          "keepDistance": true,
+          "keepDistanceRange": 3,
+          "minDistance": 3,
+          "bandMaxDistance": 4,
+          "rePosition": false,
+          "rePositionAmount": 5,
+          "dynamicLure": false,
+          "dynamicLureDelay": false,
+          "avoidAttacks": false,
+          "faceMonster": false,
+          "avoidSurround": true,
+          "maxAdjacent": 1,
+          "avoidFloorChanges": true,
+          "leashEnabled": false,
+          "anchor": false,
+          "dynamicDistance": false,
+          "lowHpKiting": false,
+          "preferDiagonal": false,
+          "orbitTarget": true,
+          "avoidCorners": true,
+          "avoidDeadEnds": true,
+          "switchThreshold": 30
+        },
+        "autoTargetMode": "E",
+        "distance": 7,
+        "enableTarget": true,
+        "mode": "stand",
+        "priorityList": [],
+        "pzAuto": "enabled"
+      },
+      "cavebot": {
+        "activeProfile": "default",
+        "profiles": {
+          "default": {
+            "labels": [],
+            "settings": {
+              "debug": false,
+              "loopRoute": true,
+              "pathfinding": true,
+              "repathDelayMs": 650,
+              "stuckTimeoutMs": 10000,
+              "useDelayMs": 300,
+              "walkDelayMs": 10
+            }
+          }
+        },
+        "schemaVersion": 4,
+        "settings": {
+          "debug": false,
+          "loopRoute": true,
+          "pathfinding": true,
+          "repathDelayMs": 650,
+          "stuckTimeoutMs": 10000,
+          "useDelayMs": 300,
+          "walkDelayMs": 10
+        }
+      },
+      "cavebotHotkey": "",
+      "supplies": {
+        "currentProfile": "Ultimate Full",
+        "profiles": {
+          "Default": {
+            "SoftBoots": false,
+            "capSwitch": true,
+            "capValue": "200",
+            "imbues": false,
+            "items": {
+              "23374": {
+                "avg": 0,
+                "max": 1600,
+                "min": 200
+              },
+              "238": {
+                "avg": 0,
+                "max": 200,
+                "min": 0
+              },
+              "7642": {
+                "avg": 0,
+                "max": 250,
+                "min": 0
+              }
+            },
+            "staminaSwitch": false,
+            "staminaValue": "0"
+          },
+          "Ultimate Full": {
+            "SoftBoots": false,
+            "capSwitch": false,
+            "capValue": "400",
+            "imbues": false,
+            "items": {
+              "23374": {
+                "avg": 0,
+                "max": 4500,
+                "min": 250
+              },
+              "53164": {
+                "avg": 0,
+                "max": 1400,
+                "min": 0
+              }
+            },
+            "staminaSwitch": false,
+            "staminaValue": "0"
+          },
+          "Ultimate Spirit": {
+            "SoftBoots": false,
+            "capSwitch": true,
+            "capValue": "400",
+            "imbues": false,
+            "items": {
+              "23374": {
+                "avg": 0,
+                "max": 2500,
+                "min": 250
+              },
+              "238": {
+                "avg": 0,
+                "max": 900,
+                "min": 0
+              }
+            },
+            "staminaSwitch": false,
+            "staminaValue": "0"
+          }
+        }
+      },
+      "enableHealFriend": false,
+      "healFriendAreaHeal": {
+        "enabled": true,
+        "hpPercent": 95,
+        "players": 2,
+        "range": 3
+      },
+      "healFriendItems": {
+        "healthItemId": 0,
+        "healthItemPercent": 80,
+        "itemRange": 6,
+        "manaItemId": 268,
+        "manaItemPercent": 80,
+        "minHpPercent": 80,
+        "minMpPercent": 80,
+        "useHealthItem": true,
+        "useManaItem": true
+      },
+      "healFriendTargeting": {
+        "players": [
+          {
+            "enabled": true,
+            "name": "Afgret",
+            "outfit": {
+              "addons": 0,
+              "auxType": 0,
+              "body": 114,
+              "feet": 113,
+              "head": 114,
+              "legs": 94,
+              "mount": 0,
+              "type": 128
+            },
+            "thresholds": {
+              "1": 80,
+              "2": 80,
+              "3": 80
+            }
+          },
+          {
+            "enabled": true,
+            "name": "Apan",
+            "outfit": {
+              "addons": 0,
+              "auxType": 0,
+              "body": 128,
+              "feet": 44,
+              "head": 114,
+              "legs": 44,
+              "mount": 0,
+              "type": 619
+            },
+            "thresholds": {
+              "1": 80,
+              "2": 80,
+              "3": 80
+            }
+          },
+          {
+            "enabled": true,
+            "name": "Argkatt",
+            "outfit": {
+              "addons": 0,
+              "auxType": 0,
+              "body": 79,
+              "feet": 87,
+              "head": 79,
+              "legs": 87,
+              "mount": 1934,
+              "type": 147
+            },
+            "thresholds": {
+              "1": 80,
+              "2": 80,
+              "3": 80
+            }
+          },
+          {
+            "enabled": true,
+            "name": "Bocu",
+            "outfit": {
+              "addons": 0,
+              "auxType": 0,
+              "body": 114,
+              "feet": 0,
+              "head": 115,
+              "legs": 95,
+              "mount": 0,
+              "type": 128
+            },
+            "thresholds": {
+              "1": 80,
+              "2": 80,
+              "3": 80
+            }
+          }
+        ],
+        "source": "party"
+      },
+      "healFriendVocationHealThresholds": {},
+      "healFriendVocationPriority": [
+        {
+          "enabled": true,
+          "key": "knights",
+          "label": "Knights"
+        },
+        {
+          "enabled": true,
+          "key": "monks",
+          "label": "Monks"
+        },
+        {
+          "enabled": true,
+          "key": "druids",
+          "label": "Druids"
+        },
+        {
+          "enabled": true,
+          "key": "sorcerers",
+          "label": "Sorcerers"
+        },
+        {
+          "enabled": true,
+          "key": "paladins",
+          "label": "Paladins"
+        }
+      ],
+      "enableHealing": true,
+      "healingEntries": [
+        {
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "id": 1,
+          "itemId": 469,
+          "kind": "spell",
+          "percent": 85,
+          "thresholdMax": 85,
+          "thresholdMin": 1,
+          "whenMetric1": "HP",
+          "whenMetric2": "HP",
+          "parameter": false,
+          "words": "exura vita"
+        },
+        {
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "id": 2,
+          "itemId": 238,
+          "kind": "potion",
+          "percent": 85,
+          "thresholdMax": 85,
+          "thresholdMin": 1,
+          "whenMetric1": "MP",
+          "whenMetric2": "MP",
+          "useType": "useOnSelf"
+        },
+        {
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "id": 3,
+          "itemId": 266,
+          "kind": "potion",
+          "percent": 50,
+          "thresholdMax": 50,
+          "thresholdMin": 1,
+          "whenMetric1": "HP",
+          "whenMetric2": "HP",
+          "useType": "useOnSelf"
+        }
+      ],
+      "healingPotionDelayMs": 1000,
+      "healingSlots": [
+        {
+          "condition": "<=",
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "itemId": 469,
+          "metric": "HP",
+          "threshold": 85,
+          "thresholdMax": 85,
+          "thresholdMin": 1,
+          "whenMetric1": "HP",
+          "whenMetric2": "HP",
+          "parameter": false,
+          "words": "exura vita"
+        },
+        {
+          "condition": "<=",
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "itemId": 238,
+          "metric": "MP",
+          "threshold": 85,
+          "thresholdMax": 85,
+          "thresholdMin": 1,
+          "whenMetric1": "MP",
+          "whenMetric2": "MP",
+          "useType": "useOnSelf"
+        },
+        {
+          "condition": "<=",
+          "conditionLogic": "and",
+          "conditionMax": "<=",
+          "conditionMin": ">=",
+          "conditionMode": "percent",
+          "enabled": true,
+          "itemId": 266,
+          "metric": "HP",
+          "threshold": 50,
+          "thresholdMax": 50,
+          "thresholdMin": 1,
+          "whenMetric1": "HP",
+          "whenMetric2": "HP",
+          "useType": "useOnSelf"
+        }
+      ],
+      "hotkey": "",
+      "sharedCombatHotkey": "",
+      "playerBlackList": [],
+      "statsOrder": [
+        "healing",
+        "healFriend",
+        "target",
+        "shooter",
+        "cavebot",
+        "timers",
+        "autoInvite",
+        "autoAccept",
+        "bossDamage",
+        "autoHaste",
+        "autoLight",
+        "ultimateFollow",
+        "antiParalyze",
+        "magicShield",
+        "autoTraining",
+        "antiIdle",
+        "manaTraining",
+        "changeGold",
+        "quickLoot",
+        "eatFood",
+        "ringSwapper",
+        "equipper",
+        "dropper",
+        "alarms"
+      ],
+      "shooter": {
+        "comboMode": false,
+        "creatureBlacklist": {
+          "lines": [],
+          "names": {}
+        },
+        "enableShooter": true,
+        "magicShooterOnHold": false,
+        "monsterGroups": {},
+        "posture": {
+          "crippling": "",
+          "elemental": "",
+          "stance": "",
+          "virtue": ""
+        },
+        "pzAuto": "enabled",
+        "selectedShooterProfile": "Default",
+        "shadowMode": false,
+        "shooterProfiles": {
+          "Default": {
+            "comboMode": false,
+            "ignoreMana": false,
+            "patternOverrides": {},
+            "presetNumber": 1,
+            "priorityList": [
+              {
+                "actionKey": "shooter-1797019480971-3",
+                "creatures": 4,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 119,
+                "ignoreMana": false,
+                "isStance": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "rangeMax": 7,
+                "rangeMin": 1,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "actionKey": "shooter-1797011256772-2",
+                "creatures": 3,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 3202,
+                "ignoreMana": false,
+                "isStance": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "rangeMax": 7,
+                "rangeMin": 1,
+                "type": "rune",
+                "useTo": "bestTile"
+              },
+              {
+                "aimAtTarget": true,
+                "creatures": 2,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 13,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "turnDelayMs": 300,
+                "type": "spell",
+                "useTo": "target",
+                "wheelBoosted": false
+              },
+              {
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 155,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 151,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "actionKey": "shooter-1797008752245-1",
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 88,
+                "ignoreMana": false,
+                "isStance": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "rangeMax": 7,
+                "rangeMin": 1,
+                "type": "spell",
+                "useTo": "target"
+              }
+            ],
+            "pvpSafe": false,
+            "requireTarget": true
+          },
+          "Were": {
+            "comboMode": false,
+            "ignoreMana": false,
+            "patternOverrides": {},
+            "presetNumber": 2,
+            "priorityList": [
+              {
+                "creatures": 5,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 24,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "creatures": 3,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 240,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target",
+                "aimAtTarget": true,
+                "turnDelayMs": 300,
+                "wheelBoosted": false
+              },
+              {
+                "creatures": 2,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 19,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target",
+                "aimAtTarget": true,
+                "turnDelayMs": 300,
+                "wheelBoosted": false
+              },
+              {
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 154,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 150,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              },
+              {
+                "creatures": 1,
+                "enabled": true,
+                "forceCast": false,
+                "hpMax": 100,
+                "hpMin": 0,
+                "id": 89,
+                "ignoreMana": false,
+                "masterOfDecay": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "orMore": true,
+                "type": "spell",
+                "useTo": "target"
+              }
+            ],
+            "pvpSafe": false,
+            "requireTarget": true
+          }
+        }
+      },
+      "shooterEnableHotkey": "",
+      "shooterHotkey": "",
+      "timers": {
+        "enabled": false,
+        "hotkey": "",
+        "rows": []
+      },
+      "misc": {
+        "advertising": {
+          "enabled": false,
+          "minutes": 2,
+          "text": ""
+        },
+        "autoPrey": {
+          "enabled": false,
+          "paidLimit": 3,
+          "rerollBonuses": false,
+          "slots": [
+            {
+              "bonuses": {},
+              "enabled": false,
+              "method": "gold",
+              "name": "",
+              "option": 0
+            },
+            {
+              "bonuses": {},
+              "enabled": false,
+              "method": "gold",
+              "name": "",
+              "option": 0
+            },
+            {
+              "bonuses": {},
+              "enabled": false,
+              "method": "gold",
+              "name": "",
+              "option": 0
+            }
+          ]
+        },
+        "containersManager": {
+          "destinations": [],
+          "enabled": false
+        },
+        "echo": false,
+        "holdTarget": false,
+        "monkCombo": {
+          "enabled": false,
+          "harmony": 5,
+          "minHp": 35,
+          "minMp": 20,
+          "mode": "combo",
+          "monsters": 5,
+          "names": "",
+          "radius": 2,
+          "refill": true,
+          "refillAt": 2,
+          "reset": true,
+          "resetCount": 2,
+          "resetSeconds": 3,
+          "spenders": {
+            "291": false,
+            "292": false,
+            "293": false,
+            "294": true,
+            "295": true
+          },
+          "targetHp": 0,
+          "windowSeconds": 20
+        },
+        "mwTimers": false,
+        "pods": false,
+        "ultimateFollow": {
+          "distance": 1,
+          "enabled": false,
+          "ids": {
+            "machete": [
+              2130,
+              3696
+            ],
+            "rope": [
+              386,
+              421,
+              12202,
+              12935,
+              14238,
+              17238,
+              21966
+            ],
+            "scythe": [
+              3653
+            ],
+            "shovel": [
+              593,
+              606,
+              608,
+              867
+            ],
+            "use": [
+              435,
+              1629,
+              1630,
+              1632,
+              1633,
+              1764,
+              1948,
+              1968,
+              2772,
+              2773,
+              4911,
+              5007,
+              5107,
+              5108,
+              5116,
+              5117,
+              5120,
+              5122,
+              5125,
+              5126,
+              5281,
+              5282,
+              5542,
+              5733,
+              5734,
+              5736,
+              5737,
+              6249,
+              6250,
+              6252,
+              6253,
+              6256,
+              6257,
+              6264,
+              7131,
+              7132,
+              7727,
+              8255,
+              8256,
+              8257,
+              8258,
+              11705,
+              11708,
+              20453,
+              20454,
+              20474,
+              21051,
+              23873,
+              23877,
+              27260,
+              30049,
+              30742,
+              30776,
+              30777,
+              30823,
+              30824,
+              31115,
+              31116,
+              31118,
+              31120,
+              31129,
+              31130,
+              31199,
+              31200,
+              31202,
+              31228,
+              31262,
+              33262,
+              34847
+            ],
+            "walk": []
+          },
+          "machete": 3308,
+          "name": "",
+          "rope": 3003,
+          "scythe": 3453,
+          "shovel": 3457
+        }
+      },
+      "tools": {
+        "alarms": {
+          "creatureDetected": {
+            "enabled": false
+          },
+          "creatureName": {
+            "enabled": false,
+            "value": ""
+          },
+          "customMessage": {
+            "enabled": false,
+            "value": ""
+          },
+          "damageTaken": {
+            "enabled": false
+          },
+          "defaultMsg": {
+            "enabled": false
+          },
+          "enabled": false,
+          "flashClient": {
+            "enabled": true
+          },
+          "friends": [],
+          "groupMembers": true,
+          "ignoreFriends": {
+            "enabled": true
+          },
+          "ignoreGuild": {
+            "enabled": false
+          },
+          "lowHealth": {
+            "enabled": false,
+            "value": 20
+          },
+          "lowMana": {
+            "enabled": false,
+            "value": 20
+          },
+          "playerAttack": {
+            "enabled": false
+          },
+          "playerDetected": {
+            "enabled": false
+          },
+          "privateMsg": {
+            "enabled": false
+          }
+        },
+        "amuletSwapper": false,
+        "amulets": {
+          "backupID": 0,
+          "backupRecoverHP": 70,
+          "criticalRecoverHP": 70,
+          "dwarvenHP": 70,
+          "dwarvenUse": false,
+          "main1ID": 0,
+          "main2ID": 0,
+          "mainHP": 70,
+          "manaSafe": true,
+          "middleRecoverHP": 70,
+          "pzID": 0,
+          "safe15HP": 65,
+          "safe15ID": 0,
+          "safe1HP": 45,
+          "safe1ID": 3081,
+          "safe2HP": 65,
+          "safe2ID": 0,
+          "safeMP": 20
+        },
+        "antiIdle": true,
+        "antiParalyze": false,
+        "antiParalyzeFallbackSlot": {},
+        "antiParalyzePrimarySlot": {},
+        "antiParalyzeStrategy": "support_first",
+        "autoAmmo": false,
+        "autoAmmoKeep1": 100,
+        "autoAmmoKeep2": 0,
+        "autoAmmoKeepClean": true,
+        "autoAmmoRefillSlots": 1,
+        "autoAmmoTargetCount": 100,
+        "autoHaste": false,
+        "autoHastePauseAttacking": false,
+        "autoHastePzCast": true,
+        "autoHasteSlot": {
+          "itemId": 469,
+          "words": "utani gran hur"
+        },
+        "autoManaTraining": false,
+        "autoManaTrainingMana": 50,
+        "autoManaTrainingSlot": {},
+        "autoTraining": false,
+        "autoTrainingWeapons": [],
+        "changeGold": true,
+        "containerResize": false,
+        "containerResizeBlacklist": [
+          "loot bag",
+          "depot box",
+          "your inbox",
+          "store inbox",
+          "23721",
+          "12902"
+        ],
+        "containerResizeSlots": 2,
+        "dropperCapItems": [
+          21175
+        ],
+        "dropperCapThreshold": 150,
+        "dropperEnabled": false,
+        "dropperSkipContainers": [
+          "loot bag",
+          "depot box",
+          "your inbox",
+          "store inbox",
+          "12902"
+        ],
+        "dropperTrashItems": [
+          283,
+          284,
+          285
+        ],
+        "dropperUseItems": [
+          21203,
+          14758
+        ],
+        "eatFood": false,
+        "equipper": {
+          "currentProfile": 1,
+          "enabled": false,
+          "profiles": {
+            "1": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #1",
+              "rules": []
+            },
+            "2": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #2",
+              "rules": []
+            },
+            "3": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #3",
+              "rules": []
+            },
+            "4": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #4",
+              "rules": []
+            },
+            "5": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #5",
+              "rules": []
+            },
+            "6": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #6",
+              "rules": []
+            },
+            "7": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #7",
+              "rules": []
+            },
+            "8": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #8",
+              "rules": []
+            },
+            "9": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #9",
+              "rules": []
+            },
+            "10": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #10",
+              "rules": []
+            },
+            "11": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #11",
+              "rules": []
+            },
+            "12": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #12",
+              "rules": []
+            },
+            "13": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #13",
+              "rules": []
+            },
+            "14": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #14",
+              "rules": []
+            },
+            "15": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #15",
+              "rules": []
+            },
+            "16": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #16",
+              "rules": []
+            },
+            "17": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #17",
+              "rules": []
+            },
+            "18": {
+              "bosses": [],
+              "enabled": false,
+              "name": "Profile #18",
+              "rules": []
+            }
+          }
+        },
+        "foods": {
+          "berserker_potion": false,
+          "blackjack": false,
+          "blackjack_hp": 25,
+          "blessed_steak": true,
+          "blessed_steak_mp": 25,
+          "blueberry_cupcake": false,
+          "blueberry_cupcake_mp": 25,
+          "bullseye_potion": false,
+          "carrion": false,
+          "carrion_hp": 25,
+          "carrot_cake": true,
+          "carrot_pie": false,
+          "consecrated": false,
+          "consecrated_mp": 25,
+          "consume_basics": false,
+          "consume_boosts": true,
+          "consume_djinn": true,
+          "consume_hirelings": false,
+          "delicatessen_salad": false,
+          "display_djinn_cooldowns": true,
+          "display_potions_cooldowns": false,
+          "lemon_cupcake": false,
+          "marinated_tiger": false,
+          "mastermind_potion": false,
+          "normal_food": true,
+          "priority": [
+            "blessed_steak",
+            "rotworm_stew",
+            "blackjack",
+            "carrion",
+            "consecrated",
+            "blueberry_cupcake",
+            "strawberry_cupcake",
+            "tropical_fried_terrorbird",
+            "veggie_casserole",
+            "carrot_cake",
+            "lemon_cupcake",
+            "marinated_tiger",
+            "delicatessen_salad",
+            "carrot_pie",
+            "bullseye_potion",
+            "mastermind_potion",
+            "berserker_potion",
+            "transcendence_potion"
+          ],
+          "rotworm_stew": true,
+          "rotworm_stew_hp": 35,
+          "strawberry_cupcake": false,
+          "strawberry_cupcake_hp": 25,
+          "transcendence_potion": false,
+          "tropical_fried_terrorbird": false,
+          "veggie_casserole": false
+        },
+        "localLight": {
+          "enabled": false,
+          "words": "utevo gran lux"
+        },
+        "lootDuringFight": true,
+        "magicShield": {
+          "enabled": true,
+          "exanaEnabled": true,
+          "exanaWords": "exana vita",
+          "holdHotkey": "Shift+F10",
+          "hpOff": 94,
+          "hpOn": 60,
+          "manaMin": 10,
+          "potionEnabled": true,
+          "potionItemId": 35563,
+          "utamoEnabled": true,
+          "utamoWords": "utamo vita"
+        },
+        "quickLoot": false,
+        "ringSwapper": false,
+        "rings": {
+          "backupID": 25698,
+          "backupRecoverHP": 70,
+          "criticalRecoverHP": 70,
+          "dwarvenHP": 70,
+          "dwarvenUse": true,
+          "main1ID": 39180,
+          "main2ID": 39182,
+          "mainHP": 70,
+          "manaSafe": true,
+          "middleRecoverHP": 70,
+          "pzID": 0,
+          "safe15HP": 65,
+          "safe15ID": 0,
+          "safe1HP": 45,
+          "safe1ID": 3088,
+          "safe2HP": 65,
+          "safe2ID": 3048,
+          "safeMP": 20
+        },
+        "walkToLoot": false,
+        "walkToLootDistance": 6
+      }
+    }
+  }
+}

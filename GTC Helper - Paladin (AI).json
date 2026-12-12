@@ -1,0 +1,117 @@
+{
+  "gtcHelperPreset": 1,
+  "profiles": {
+    "Paladin (AI)": {
+      "shooter": {
+        "comboMode": false,
+        "creatureBlacklist": {
+          "lines": [],
+          "names": {}
+        },
+        "enableShooter": true,
+        "magicShooterOnHold": false,
+        "monsterGroups": {},
+        "posture": {
+          "crippling": "",
+          "elemental": "",
+          "stance": "",
+          "virtue": ""
+        },
+        "pzAuto": "enabled",
+        "selectedShooterProfile": "Default",
+        "shadowMode": false,
+        "shooterProfiles": {
+          "Default": {
+            "comboMode": false,
+            "ignoreMana": false,
+            "patternOverrides": {},
+            "presetNumber": 1,
+            "priorityList": [
+              {
+                "type": "spell",
+                "id": 124,
+                "enabled": true,
+                "hpMin": 0,
+                "hpMax": 100,
+                "creatures": 3,
+                "orMore": true,
+                "forceCast": false,
+                "useTo": "target",
+                "ignoreMana": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "masterOfDecay": false,
+                "playerHpMax": 50,
+                "harmony": 0,
+                "harmonyOperator": ">=",
+                "turnDelayMs": 300,
+                "wheelBoosted": false,
+                "ignoreTurnedMelee": false
+              },
+              {
+                "type": "spell",
+                "id": 111,
+                "enabled": true,
+                "hpMin": 0,
+                "hpMax": 100,
+                "creatures": 1,
+                "orMore": true,
+                "forceCast": false,
+                "useTo": "target",
+                "ignoreMana": false,
+                "masterOfFlames": false,
+                "masterOfThunder": false,
+                "masterOfDecay": false,
+                "playerHpMax": 50,
+                "harmony": 0,
+                "harmonyOperator": ">=",
+                "turnDelayMs": 300,
+                "wheelBoosted": false,
+                "ignoreTurnedMelee": false
+              }
+            ],
+            "pvpSafe": false,
+            "pvpMode": false,
+            "requireTarget": true
+          }
+        }
+      },
+      "shooterEnableHotkey": "F10",
+      "shooterHotkey": "F10",
+      "target": {
+        "allCreatures": true,
+        "allCreaturesIndex": 1,
+        "allCreaturesSettings": {
+          "priority": 0,
+          "danger": 0,
+          "maxDistance": 10,
+          "movementMode": "distance_range",
+          "keepDistance": true,
+          "keepDistanceRange": 3,
+          "minDistance": 3,
+          "bandMaxDistance": 4,
+          "rePosition": false,
+          "rePositionAmount": 5,
+          "avoidSurround": true,
+          "maxAdjacent": 2,
+          "avoidFloorChanges": true,
+          "leashEnabled": false,
+          "leashMax": 8,
+          "leashAnchor": "combat_start",
+          "anchor": false,
+          "anchorRange": 4,
+          "avoidCorners": true,
+          "avoidDeadEnds": true,
+          "switchThreshold": 25
+        },
+        "autoTargetMode": "E",
+        "distance": 7,
+        "enableTarget": true,
+        "mode": "stand",
+        "priorityList": [],
+        "pzAuto": "enabled"
+      },
+      "autoTargetHotkey": "F11"
+    }
+  }
+}
